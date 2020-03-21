@@ -1,0 +1,5 @@
+mdvl-meta-reduced (1.0.0) stable; urgency=medium
+
+  * Package created with MDPC 2
+
+ -- Linux-Fan, Ma_Sys.ma <Ma_Sys.ma@web.de>  Sat, 21 Mar 2020 23:38:58 +0100
