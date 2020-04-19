@@ -17,17 +17,17 @@
 	i3lock, i3status, xclip, spice-vdagent, xserver-xorg-video-vesa,
 	gdmap, xinput, ranger, i3-wm, suckless-tools, rxvt-unicode-lite,
 	xbacklight, gufw, xournal, zathura-ps, cifs-utils, unison, unison-gtk,
-	firefox-esr, pandoc, xscreensaver, pdf-presenter-console,
+	firefox-esr, pandoc, xscreensaver, pdf-presenter-console, pavucontrol,
 	mdvl-d5man2, mdvl-d5man-legacy, mdvl-progress, mdvl-adler32,
 	mdvl-cone-ma, mdvl-jmbb, mdvl-screenindex, mdvl-scanning,
-	mdvl-xwarppointer</property>
+	mdvl-xwarppointer, mdvl-ma-inventory-2</property>
 <property name="mdpc.descrs"
 	>MDVL Metapackage for reduced installations</property>
 <property name="mdpc.descrl">
  This package provides a basic MDVL system including some graphical utilties
  but excluding most media-processing, LaTeX and other complex packages. This
- way, a system which does not yet fit on a CD but is smaller than a DVD can
- be obtained. Additionally, this package depends on most MDVL-specific packages
+ way, a system suitable for a live CD may obtained. Additionally, this package
+ depends on most MDVL-specific packages
 </property>
 
 <!-- CI INTEGRATION -->

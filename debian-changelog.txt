@@ -1,3 +1,9 @@
+mdvl-meta-reduced (1.0.1) stable; urgency=medium
+
+  * Add dependency on pavucontrol.
+
+ -- Linux-Fan, Ma_Sys.ma <Ma_Sys.ma@web.de>  Sun, 19 Apr 2020 15:51:19 +0200
+
 mdvl-meta-reduced (1.0.0) stable; urgency=medium
 
   * Package created with MDPC 2
