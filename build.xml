@@ -10,17 +10,18 @@
 <!-- METAPACKGAGE SPECIFIC DETAILS -->
 <property name="mdpc.name" value="mdvl-meta-reduced"/>
 <property name="mdpc.depends"
-	>mdvl-meta-mincli, mdvl-meta-minbuild, erlang, erlang-base, erlang-doc,
-        jedit, cadaver, gbase, conky, smartmontools, testdisk, gparted,
-	usbutils, xfonts-terminus, zathura, genisoimage, feh, nmap, wireshark,
-	xorg, firmware-linux, firmware-linux-free, firmware-linux-nonfree,
-	i3lock, i3status, xclip, spice-vdagent, xserver-xorg-video-vesa,
-	gdmap, xinput, ranger, i3-wm, suckless-tools, rxvt-unicode-lite,
-	xbacklight, gufw, xournal, zathura-ps, cifs-utils, unison, unison-gtk,
-	firefox-esr, pandoc, xscreensaver, pdf-presenter-console, pavucontrol,
-	mdvl-d5man2, mdvl-d5man-legacy, mdvl-progress, mdvl-adler32,
-	mdvl-cone-ma, mdvl-jmbb, mdvl-screenindex, mdvl-scanning,
-	mdvl-xwarppointer, mdvl-ma-inventory-2, mdvl-i3bar</property>
+	>erlang, erlang-base, erlang-doc, jedit, cadaver, gbase, conky,
+        smartmontools, testdisk, gparted, usbutils, xfonts-terminus, zathura,
+        genisoimage, feh, nmap, wireshark, xorg, firmware-linux,
+        firmware-linux-free, firmware-linux-nonfree, i3lock, i3status, xclip,
+        spice-vdagent, xserver-xorg-video-vesa, gdmap, xinput, ranger, i3-wm,
+        suckless-tools, rxvt-unicode-lite, xbacklight, gufw, xournal,
+        zathura-ps, cifs-utils, unison, unison-gtk, firefox-esr, pandoc,
+        xscreensaver, pdf-presenter-console, pavucontrol, mdvl-meta-mincli,
+        mdvl-meta-minbuild, mdvl-d5man2, mdvl-d5man-legacy, mdvl-progress,
+        mdvl-adler32, mdvl-cone-ma, mdvl-jmbb, mdvl-screenindex, mdvl-scanning,
+	mdvl-xwarppointer, mdvl-ma-inventory-2, mdvl-i3bar,
+        mdvl-vifm-ext</property>
 <property name="mdpc.descrs"
 	>MDVL Metapackage for reduced installations</property>
 <property name="mdpc.descrl">

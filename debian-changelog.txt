@@ -1,3 +1,9 @@
+mdvl-meta-reduced (1.0.3) stable; urgency=medium
+
+  * Add dependency on newly created mdvl-vifm-ext
+
+ -- Linux-Fan, Ma_Sys.ma <Ma_Sys.ma@web.de>  Mon, 24 Aug 2020 00:06:32 +0200
+
 mdvl-meta-reduced (1.0.2) stable; urgency=medium
 
   * Add dependency on newly created mdvl-i3bar.
