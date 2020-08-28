@@ -1,3 +1,9 @@
+mdvl-meta-reduced (1.0.4) stable; urgency=medium
+
+  * Remove dependency on ranger.
+
+ -- Linux-Fan, Ma_Sys.ma <Ma_Sys.ma@web.de>  Sat, 29 Aug 2020 00:41:32 +0200
+
 mdvl-meta-reduced (1.0.3) stable; urgency=medium
 
   * Add dependency on newly created mdvl-vifm-ext
