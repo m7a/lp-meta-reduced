@@ -17,10 +17,12 @@
         spice-vdagent, xserver-xorg-video-vesa, gdmap, xinput, i3-wm,
         suckless-tools, rxvt-unicode-lite, xbacklight, gufw, xournal,
         zathura-ps, cifs-utils, unison, unison-gtk, firefox-esr, pandoc,
-        xscreensaver, pdf-presenter-console, pavucontrol, mdvl-meta-mincli,
+        xscreensaver, pdf-presenter-console, pavucontrol, zfs-dkms,
+        zfsutils-linux,
+        mdvl-meta-mincli,
         mdvl-meta-minbuild, mdvl-d5man2, mdvl-d5man-legacy, mdvl-progress,
         mdvl-adler32, mdvl-cone-ma, mdvl-jmbb, mdvl-screenindex, mdvl-scanning,
-	mdvl-xwarppointer, mdvl-ma-inventory-2, mdvl-i3bar,
+	mdvl-xwarppointer, mdvl-ma-inventory-2, mdvl-i3bar, mdvl-loadmon,
         mdvl-vifm-ext</property>
 <property name="mdpc.descrs"
 	>MDVL Metapackage for reduced installations</property>
