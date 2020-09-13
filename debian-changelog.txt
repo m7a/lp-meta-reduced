@@ -1,3 +1,9 @@
+mdvl-meta-reduced (1.0.7) stable; urgency=medium
+
+  * Add dependency on big4.
+
+ -- Linux-Fan, Ma_Sys.ma <Ma_Sys.ma@web.de>  Sun, 13 Sep 2020 21:42:34 +0200
+
 mdvl-meta-reduced (1.0.6) stable; urgency=medium
 
   * Add dependency on ZFS (!)
