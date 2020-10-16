@@ -1,3 +1,9 @@
+mdvl-meta-reduced (1.0.9) stable; urgency=medium
+
+  * Add zfs-initramfs to support root on ZFS.
+
+ -- Linux-Fan, Ma_Sys.ma <Ma_Sys.ma@web.de>  Fri, 16 Oct 2020 20:20:59 +0200
+
 mdvl-meta-reduced (1.0.8) stable; urgency=medium
 
   * Move some dependencies to mdvl-meta-mincli.
