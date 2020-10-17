@@ -1,3 +1,9 @@
+mdvl-meta-reduced (1.0.10) stable; urgency=medium
+
+  * Add dependency on mdvl-mahalt.
+
+ -- Linux-Fan, Ma_Sys.ma <Ma_Sys.ma@web.de>  Sat, 17 Oct 2020 05:30:20 +0200
+
 mdvl-meta-reduced (1.0.9) stable; urgency=medium
 
   * Add zfs-initramfs to support root on ZFS.
