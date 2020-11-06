@@ -1,3 +1,9 @@
+mdvl-meta-reduced (1.0.13) stable; urgency=medium
+
+  * Add dependency on password-gorilla.
+
+ -- Linux-Fan, Ma_Sys.ma <Ma_Sys.ma@web.de>  Fri, 06 Nov 2020 18:11:33 +0100
+
 mdvl-meta-reduced (1.0.12) stable; urgency=medium
 
   * Add dependency on bmon.

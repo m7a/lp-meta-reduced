@@ -19,6 +19,7 @@
         zathura-ps, cifs-utils, unison, unison-gtk, firefox-esr, pandoc,
         xscreensaver, pdf-presenter-console, pavucontrol, zfs-dkms,
         zfsutils-linux, zfs-initramfs, efivar, efibootmgr, bmon,
+        password-gorilla,
         mdvl-meta-mincli, mdvl-meta-minbuild, mdvl-mahalt,
         mdvl-d5man2, mdvl-d5man-legacy, mdvl-progress, mdvl-adler32,
         mdvl-cone-ma, mdvl-screenindex, mdvl-scanning, mdvl-xwarppointer,
