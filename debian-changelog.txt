@@ -1,3 +1,10 @@
+mdvl-meta-reduced (1.0.15) stable; urgency=medium
+
+  * Move dependencies on live-wrapper, dhex, aufs-tools from package
+    mdvl-meta-mincli as to make it installable on Debian testing systems.
+
+ -- Linux-Fan, Ma_Sys.ma <Ma_Sys.ma@web.de>  Sat, 07 Nov 2020 22:58:41 +0100
+
 mdvl-meta-reduced (1.0.14) stable; urgency=medium
 
   * Add dependency on open-infrastructure-container-tools.
