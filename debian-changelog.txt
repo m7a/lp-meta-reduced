@@ -1,3 +1,9 @@
+mdvl-meta-reduced (1.0.18) stable; urgency=medium
+
+  * Add dependency on mdvl-image-viewer (newly provided package).
+
+ -- Linux-Fan, Ma_Sys.ma <Ma_Sys.ma@web.de>  Fri, 18 Dec 2020 00:25:54 +0100
+
 mdvl-meta-reduced (1.0.17) stable; urgency=medium
 
   * Replace mdvl-ncpamixer by pamix.
