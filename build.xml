@@ -12,7 +12,7 @@
 <property name="mdpc.depends"
 	>erlang, erlang-base, erlang-doc, jedit, cadaver, gbase, conky,
 	smartmontools, testdisk, gparted, usbutils, xfonts-terminus, zathura,
-	genisoimage, feh, nmap, wireshark, xorg, firmware-linux,
+	genisoimage, feh, nmap, wireshark, xorg, firmware-linux, oathtool,
 	firmware-linux-free, firmware-linux-nonfree, i3lock, i3status, xclip,
 	spice-vdagent, xserver-xorg-video-vesa, gdmap, xinput, i3-wm,
 	suckless-tools, rxvt-unicode-lite, xbacklight, gufw, xournal,

@@ -1,3 +1,9 @@
+mdvl-meta-reduced (1.0.21) stable; urgency=medium
+
+  * Add dependency on oathtool.
+
+ -- Linux-Fan, Ma_Sys.ma <Ma_Sys.ma@web.de>  Tue, 06 Apr 2021 00:15:36 +0200
+
 mdvl-meta-reduced (1.0.20) stable; urgency=medium
 
   * Add dependency on mdvl-dirstat package.
