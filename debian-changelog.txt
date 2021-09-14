@@ -1,3 +1,9 @@
+mdvl-meta-reduced (1.0.24) stable; urgency=medium
+
+  * Add dependency on fonts-mononoki.
+
+ -- Linux-Fan, Ma_Sys.ma <Ma_Sys.ma@web.de>  Tue, 14 Sep 2021 14:47:23 +0200
+
 mdvl-meta-reduced (1.0.23) stable; urgency=medium
 
   * Downgrade aufs-tools to recommends to allow installation on Debian Bullseye
