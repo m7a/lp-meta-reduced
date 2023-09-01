@@ -26,7 +26,7 @@
 	mdvl-ma-inventory-2, mdvl-i3bar, mdvl-vifm-ext, mdvl-infobg,
 	mdvl-image-viewer, mdvl-bin2bmp, mdvl-dirstat</property>
 <!-- not available in bullseye? -->
-<property name="mdpc.recommends" value="aufs-tools, live-wrapper"/>
+<property name="mdpc.recommends" value="live-wrapper"/>
 <property name="mdpc.descrs"
 	>MDVL Metapackage for reduced installations</property>
 <property name="mdpc.descrl">
@@ -37,9 +37,7 @@
 </property>
 
 <!-- CI INTEGRATION -->
-<target name="package_triggered" depends="package">
-	<property name="masysma.ci.trigger" value="newver"/>
-</target>
+<target name="autoci" depends="autopackage"/>
 
 <!-- CONST TPL IMPORT -->
 <property environment="env"/>
