@@ -10,12 +10,12 @@
 <!-- METAPACKGAGE SPECIFIC DETAILS -->
 <property name="mdpc.name" value="mdvl-meta-reduced"/>
 <property name="mdpc.depends"
-	>erlang, erlang-base, erlang-doc, jedit, cadaver, gbase, conky,
+	>erlang, erlang-base, erlang-doc, jedit, cadaver, conky,
 	smartmontools, testdisk, gparted, usbutils, xfonts-terminus, zathura,
 	genisoimage, feh, nmap, wireshark, xorg, firmware-linux, oathtool,
 	firmware-linux-free, firmware-linux-nonfree, i3lock, i3status, xclip,
 	spice-vdagent, xserver-xorg-video-vesa, gdmap, xinput, i3-wm,
-	suckless-tools, rxvt-unicode-lite, xbacklight, gufw, xournal,
+	suckless-tools, rxvt-unicode, xbacklight, gufw, xournal,
 	zathura-ps, cifs-utils, unison, unison-gtk, firefox-esr, pandoc,
 	xscreensaver, pdf-presenter-console, pavucontrol, pamix, efivar,
 	efibootmgr, bmon, dhex, password-gorilla,
