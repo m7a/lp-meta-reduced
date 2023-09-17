@@ -1,3 +1,9 @@
+mdvl-meta-reduced (1.0.27) stable; urgency=medium
+
+  * Downgrade bupstash to recommends since it fails to build for i386...
+
+ -- Ma_Sys.ma Linux-Fan <info@masysma.net>  Sun, 17 Sep 2023 16:08:00 +0200
+
 mdvl-meta-reduced (1.0.26) stable; urgency=medium
 
   * Downgrade ZFS to recommends to allow not installing it on i386
