@@ -17,16 +17,17 @@
 	spice-vdagent, xserver-xorg-video-vesa, gdmap, xinput, i3-wm,
 	suckless-tools, rxvt-unicode-lite, xbacklight, gufw, xournal,
 	zathura-ps, cifs-utils, unison, unison-gtk, firefox-esr, pandoc,
-	xscreensaver, pdf-presenter-console, pavucontrol, zfs-dkms, pamix,
-	zfsutils-linux, zfs-initramfs, efivar, efibootmgr, bmon, dhex,
-	password-gorilla, open-infrastructure-container-tools, fonts-mononoki,
+	xscreensaver, pdf-presenter-console, pavucontrol, pamix, efivar,
+	efibootmgr, bmon, dhex, password-gorilla,
+	open-infrastructure-container-tools, fonts-mononoki,
 	mdvl-meta-mincli, mdvl-meta-minbuild, mdvl-mahalt, mdvl-bupstash,
 	mdvl-d5man2, mdvl-d5man-legacy, mdvl-progress, mdvl-adler32,
 	mdvl-cone-ma, mdvl-screenindex, mdvl-scanning, mdvl-xwarppointer,
 	mdvl-ma-inventory-2, mdvl-i3bar, mdvl-vifm-ext, mdvl-infobg,
 	mdvl-image-viewer, mdvl-bin2bmp, mdvl-dirstat</property>
-<!-- not available in bullseye? -->
-<property name="mdpc.recommends" value="live-wrapper"/>
+<!-- ZFS only a recommends such that we can avoid installing it on i386 -->
+<property name="mdpc.recommends"
+		value="live-wrapper, zfs-dkms, zfsutils-linux, zfs-initramfs"/>
 <property name="mdpc.descrs"
 	>MDVL Metapackage for reduced installations</property>
 <property name="mdpc.descrl">
