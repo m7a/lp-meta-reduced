@@ -1,3 +1,9 @@
+mdvl-meta-reduced (1.0.31) stable; urgency=medium
+
+  * Remove implict dependency on gimp by moving mdvl-scanning to mdvl-common.
+
+ -- Ma_Sys.ma Linux-Fan <info@masysma.net>  Sat, 28 Jun 2025 21:18:35 +0200
+
 mdvl-meta-reduced (1.0.30) stable; urgency=medium
 
   * Move selected tools to mdvl-meta-normal to reduce DVD size
