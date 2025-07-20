@@ -28,7 +28,7 @@
 <!-- ZFS, Bupstash only a recommends such that we can do without them on i386 -->
 <property name="mdpc.recommends"
 	>live-wrapper, zfs-dkms, zfsutils-linux, zfs-initramfs,
-	mdvl-bupstash</property>
+	linux-headers-amd64, mdvl-bupstash</property>
 <property name="mdpc.descrs"
 	>MDVL Metapackage for reduced installations</property>
 <property name="mdpc.descrl">
