@@ -10,7 +10,7 @@
 <!-- METAPACKGAGE SPECIFIC DETAILS -->
 <property name="mdpc.name" value="mdvl-meta-reduced"/>
 <property name="mdpc.depends"
-	>erlang, erlang-base, erlang-doc, jedit, cadaver, conky,
+	>erlang, erlang-base, jedit, cadaver, conky,
 	smartmontools, testdisk, gparted, usbutils, xfonts-terminus, zathura,
 	genisoimage, feh, nmap, wireshark, xorg, firmware-linux, oathtool,
 	firmware-linux-free, firmware-linux-nonfree, i3lock, i3status, xclip,

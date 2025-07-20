@@ -1,3 +1,9 @@
+mdvl-meta-reduced (1.0.33) stable; urgency=medium
+
+  * Move erlang-doc to -meta-common
+
+ -- Ma_Sys.ma Linux-Fan <info@masysma.net>  Sun, 20 Jul 2025 19:29:23 +0200
+
 mdvl-meta-reduced (1.0.32) stable; urgency=medium
 
   * Add linux-headers as required for ZFS
